@@ -4,4 +4,4 @@ Welcome to the StreamStatsWidgetsOverlayApp wiki!
 [How to install](Installation)
 
 ### Widgets
-[Making widgets](Widget Creation)
+[Making widgets](Widget-Creation)
